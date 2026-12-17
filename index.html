@@ -1,0 +1,31 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="theme-color" content="#101828">
+  <title>Tic-Tac-Toe</title>
+  <link rel="stylesheet" href="styles.css">
+  <script src="script.js" defer></script>
+</head>
+<body>
+  <main class="game">
+    <p class="eyebrow">CLASSIC TWO-PLAYER GAME</p>
+    <h1>Tic-Tac-Toe</h1>
+    <p id="status" class="status" role="status" aria-live="polite">Player X's turn</p>
+    <div id="board" class="board" aria-label="Tic-tac-toe board">
+      <button class="cell" data-index="0" aria-label="Row 1, column 1"></button>
+      <button class="cell" data-index="1" aria-label="Row 1, column 2"></button>
+      <button class="cell" data-index="2" aria-label="Row 1, column 3"></button>
+      <button class="cell" data-index="3" aria-label="Row 2, column 1"></button>
+      <button class="cell" data-index="4" aria-label="Row 2, column 2"></button>
+      <button class="cell" data-index="5" aria-label="Row 2, column 3"></button>
+      <button class="cell" data-index="6" aria-label="Row 3, column 1"></button>
+      <button class="cell" data-index="7" aria-label="Row 3, column 2"></button>
+      <button class="cell" data-index="8" aria-label="Row 3, column 3"></button>
+    </div>
+    <button id="reset" class="reset">Play again ↻</button>
+    <p class="hint">Take turns on the same device. First to get three in a row wins!</p>
+  </main>
+</body>
+</html>
